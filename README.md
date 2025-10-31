@@ -1,0 +1,2 @@
+# CursorBackgroundAgents
+CursorBackgroundAgents
